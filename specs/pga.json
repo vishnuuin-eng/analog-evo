@@ -1,0 +1,26 @@
+{
+  "block": "PGA",
+  "gates": {
+    "gain_err_pct": {
+      "hi": 1.0,
+      "unit": "pct"
+    },
+    "asym_pct": {
+      "hi": 0.5,
+      "unit": "pct"
+    },
+    "ripple_vpp": {
+      "hi": 0.05,
+      "unit": "V"
+    },
+    "thd_pct": {
+      "hi": 0.1,
+      "unit": "pct"
+    }
+  },
+  "corners": [
+    "ss105",
+    "tt27",
+    "ffm40"
+  ]
+}

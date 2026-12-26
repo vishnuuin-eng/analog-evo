@@ -1,0 +1,26 @@
+{
+  "block": "OTA",
+  "gates": {
+    "gain_db": {
+      "lo": 60,
+      "unit": "dB"
+    },
+    "ugb_hz": {
+      "lo": 10000000,
+      "unit": "Hz"
+    },
+    "pm_deg": {
+      "lo": 45,
+      "unit": "deg"
+    },
+    "idd_a": {
+      "hi": 0.0005,
+      "unit": "A"
+    }
+  },
+  "corners": [
+    "ss105",
+    "tt27",
+    "ff105"
+  ]
+}

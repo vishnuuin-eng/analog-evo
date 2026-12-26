@@ -1,0 +1,26 @@
+{
+  "block": "BG",
+  "gates": {
+    "vref_err_mv": {
+      "hi": 2.0,
+      "unit": "mV"
+    },
+    "tc_ppm_k": {
+      "hi": 10,
+      "unit": "ppm/K"
+    },
+    "startup_overshoot_mv": {
+      "hi": 50,
+      "unit": "mV"
+    },
+    "idd_a": {
+      "hi": 0.0002,
+      "unit": "A"
+    }
+  },
+  "corners": [
+    "ss105",
+    "tt27",
+    "ffm40"
+  ]
+}

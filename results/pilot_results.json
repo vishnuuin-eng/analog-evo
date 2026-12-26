@@ -1,0 +1,155 @@
+[
+  {
+    "block": "ota",
+    "params": {
+      "ibias_uA": 12,
+      "ccomp_pF": 1.0,
+      "minput": 8,
+      "mcas": 10
+    },
+    "score": 0,
+    "violations": {},
+    "evals": 41,
+    "wall_s": 0.006,
+    "playbook": [
+      {
+        "knob": "ccomp_pF",
+        "dir": 1,
+        "from": 0.5,
+        "to": 0.75,
+        "score": 1.4239506148461272
+      },
+      {
+        "knob": "ccomp_pF",
+        "dir": 1,
+        "from": 0.75,
+        "to": 1.0,
+        "score": 0.798110613196831
+      },
+      {
+        "knob": "mcas",
+        "dir": 1,
+        "from": 4,
+        "to": 6,
+        "score": 0.3157603471603017
+      },
+      {
+        "knob": "mcas",
+        "dir": 1,
+        "from": 6,
+        "to": 8,
+        "score": 0.045339343091348246
+      },
+      {
+        "knob": "mcas",
+        "dir": 1,
+        "from": 8,
+        "to": 10,
+        "score": 0
+      }
+    ],
+    "status": "PASS_ANALYTIC"
+  },
+  {
+    "block": "pga",
+    "params": {
+      "rf_ratio": 1.0075,
+      "sw_w": 1.0,
+      "boost_v": 0.6,
+      "iref_uA": 12.5
+    },
+    "score": 0,
+    "violations": {},
+    "evals": 24,
+    "wall_s": 0.0003,
+    "playbook": [
+      {
+        "knob": "boost_v",
+        "dir": 1,
+        "from": 0.0,
+        "to": 0.3,
+        "score": 0.27536144578313504
+      },
+      {
+        "knob": "boost_v",
+        "dir": 1,
+        "from": 0.3,
+        "to": 0.6,
+        "score": 0.039784482758622675
+      },
+      {
+        "knob": "rf_ratio",
+        "dir": -1,
+        "from": 1.01,
+        "to": 1.0075,
+        "score": 0
+      }
+    ],
+    "status": "PASS_ANALYTIC"
+  },
+  {
+    "block": "bg",
+    "params": {
+      "r_ratio": 1.0075,
+      "trim_code": 20,
+      "c_nb_pF": 1.0,
+      "throttle_mohm": 4.0
+    },
+    "score": 0,
+    "violations": {},
+    "evals": 54,
+    "wall_s": 0.0008,
+    "playbook": [
+      {
+        "knob": "throttle_mohm",
+        "dir": 1,
+        "from": 0.0,
+        "to": 2.0,
+        "score": 16.10600000000001
+      },
+      {
+        "knob": "c_nb_pF",
+        "dir": 1,
+        "from": 0.0,
+        "to": 1.0,
+        "score": 11.836000000000011
+      },
+      {
+        "knob": "trim_code",
+        "dir": -1,
+        "from": 32,
+        "to": 28,
+        "score": 8.23600000000001
+      },
+      {
+        "knob": "trim_code",
+        "dir": -1,
+        "from": 28,
+        "to": 24,
+        "score": 4.636000000000011
+      },
+      {
+        "knob": "trim_code",
+        "dir": -1,
+        "from": 24,
+        "to": 20,
+        "score": 1.6380000000000037
+      },
+      {
+        "knob": "throttle_mohm",
+        "dir": 1,
+        "from": 2.0,
+        "to": 4.0,
+        "score": 0.3680000000000039
+      },
+      {
+        "knob": "r_ratio",
+        "dir": -1,
+        "from": 1.01,
+        "to": 1.0075,
+        "score": 0
+      }
+    ],
+    "status": "PASS_ANALYTIC"
+  }
+]
